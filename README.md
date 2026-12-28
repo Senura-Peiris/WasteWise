@@ -54,6 +54,8 @@ The Administrator Portal allows authorized administrators to manage and coordina
 - Update vehicle collection statuses.
 - Maintain current vehicle location coordinates and route information.
 
+<img src="https://github.com/Senura-Peiris/WasteWise/blob/master/admin-dashboard.png" alt="admin dashboard imae" height="500px" width="700px">
+
 ### 👑 3. System Owner Portal
 
 The System Owner Portal provides centralized administrative control over the WasteWise platform.
