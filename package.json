@@ -3,15 +3,20 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "scripts": {
-    "dev": "vite --port 5173 --strictPort",
-    "dev:admin": "vite --port 5174 --strictPort --bypass-lock",
-    "dev:owner": "vite --port 5175 --strictPort --bypass-lock",
-    "dev:both": "vite --port 5173",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
-  },
+  
+"scripts": {
+  "dev": "vite --port 5173 --strictPort",
+  "dev:admin": "vite --port 5174 --strictPort --bypass-lock",
+  "dev:owner": "vite --port 5175 --strictPort --bypass-lock",
+  "dev:both": "vite --port 5173",
+  "build": "vite build --mode resident",
+  "build:resident": "vite build --mode resident",
+  "build:admin": "vite build --mode admin",
+  "build:owner": "vite build --mode owner",
+  "lint": "eslint .",
+  "preview": "vite preview"
+}
+,
   "dependencies": {
     "firebase": "^13.5.1",
     "leaflet": "^1.9.4",

@@ -223,11 +223,15 @@ function OwnerApp() {
 // MAIN APPLICATION
 // ==========================================
 
+
 function App() {
   const currentPort = window.location.port;
 
+  // Production deployment selection
+  const portal = __WASTEWISE_PORTAL__;
+
   // Owner website
-  if (currentPort === "5175") {
+  if (portal === "owner" || currentPort === "5175") {
     return (
       <BrowserRouter>
         <OwnerApp />
@@ -236,7 +240,7 @@ function App() {
   }
 
   // Admin website
-  if (currentPort === "5174") {
+  if (portal === "admin" || currentPort === "5174") {
     return (
       <BrowserRouter>
         <AdminApp />
@@ -244,7 +248,7 @@ function App() {
     );
   }
 
-  // Resident website (default)
+  // Resident website
   return (
     <BrowserRouter>
       <ResidentApp />

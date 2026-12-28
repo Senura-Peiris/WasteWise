@@ -1,11 +1,19 @@
-import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
+import react from "@vitejs/plugin-react";
+import { defineConfig } from "vite";
 
-// https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
+    apply: "serve",
   },
+
   plugins: [react()],
-})
+
+  build: {
+    outDir: `dist-${mode}`,
+    emptyOutDir: true,
+  },
+
+  define: {
+    __WASTEWISE_PORTAL__: JSON.stringify(mode),
+  },
+}));
