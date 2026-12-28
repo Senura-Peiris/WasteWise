@@ -49,7 +49,7 @@ Here is the user website link : https://wastewise-user.netlify.app/
 
 ### 🛡️ 2. Administrator Portal
 
-The Administrator Portal allows authorized administrators to manage and coordinate waste collection activities.
+The Administrator Portal allows authorized administrators to manage and coordinate waste collection activities.Here is the Link for Admin Webpage: https://wastewise-adminsite.netlify.app/admin-login
 
 **Features include:**
 - Secure administrator login.
