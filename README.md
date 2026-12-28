@@ -251,3 +251,12 @@ By bringing residents, administrators, and waste management authorities together
 ## 👨‍💻 Development
 
 WasteWise is developed as a web-based application using React.js and Firebase. The project is designed with a modular structure to support future enhancements, additional management features, and integration with external services.
+
+## Hosting
+Use Netlify to host the frontend. I use build seperately for each user( residence, admin and owner). 
+Portal	                  Build command	               Publish directory
+<b>Resident:</b>	   npm run build:resident	             dist-resident
+<b>Admin:</b>	       npm run build:admin	               dist-admin
+<b>Owner:</b>	        npm run build:owner	               dist-owner
+
+So i have three seperate links for one system for three users.I have added them in the above contents. 
