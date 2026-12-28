@@ -27,6 +27,7 @@ Administrators can manage collection schedules, publish announcements, send noti
 ### 👥 1. Resident Portal
 
 The Resident Portal provides users with a personalized dashboard to access waste management services and community information.
+Here is the user website link : https://wastewise-user.netlify.app/ 
 
 **Features include:**
 - User registration and secure login.
