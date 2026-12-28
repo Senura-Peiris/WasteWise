@@ -36,7 +36,13 @@ The Resident Portal provides users with a personalized dashboard to access waste
 - View collection updates and available vehicle information.
 - Access relevant waste management information through a centralized interface.
 
-<img src="[http://github.com/Senura-Peiris/WasteWise/blob/master/user-dashboard.png](https://github.com/Senura-Peiris/WasteWise/blob/master/user-dashboard.png)" alt="user dashboard image" width="700px" height="500px">
+
+<img
+  src="https://raw.githubusercontent.com/Senura-Peiris/WasteWise/master/user-dashboard.png"
+  alt="WasteWise User Dashboard"
+  width="700"
+/>
+
 
 ### 🛡️ 2. Administrator Portal
 
