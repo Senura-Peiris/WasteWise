@@ -69,7 +69,7 @@ The Administrator Portal allows authorized administrators to manage and coordina
 
 ### 👑 3. System Owner Portal
 
-The System Owner Portal provides centralized administrative control over the WasteWise platform.
+The System Owner Portal provides centralized administrative control over the WasteWise platform. This is the Link to Owner Website: https://wastewise-owner.netlify.app/owner-login
 
 **Features include:**
 - Secure owner authentication.
