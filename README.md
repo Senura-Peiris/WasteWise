@@ -6,7 +6,7 @@ The system aims to bridge the communication gap between local communities and wa
 
 Administrators can manage collection schedules, publish announcements, send notifications, and maintain collection vehicle information, while the system owner has centralized control over administrator access and platform management.
 
-<img src="https://github.com/Senura-Peiris/WasteWise/blob/master/wastewise%20index%20page.jpeg" width="600px">
+<img src="https://github.com/Senura-Peiris/WasteWise/blob/master/wastewise%20index%20page.jpeg" width="100%">
 
 ---
 
