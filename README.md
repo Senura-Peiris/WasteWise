@@ -69,6 +69,8 @@ The System Owner Portal provides centralized administrative control over the Was
 
 Only authorized administrators can access administrative management features, while administrator privileges are controlled by the system owner.
 
+<img src="https://github.com/Senura-Peiris/WasteWise/blob/master/owner-dashboard.png" alt="owner dashboard image" width="700px" height="500px">
+
 ### 🚛 4. Collection Vehicle Management
 
 WasteWise includes a vehicle management module that helps administrators maintain collection fleet information.
